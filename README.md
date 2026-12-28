@@ -58,6 +58,8 @@ export default class App extends React.Component {
 <ProgressBar height="8" bgcolor="#F43059" duration="1" />
 ```
 
+**top** - Offset the bar from the top of the viewport. Defaults to 0. Use a number for pixels (e.g. `top={48}`) or a CSS length (e.g. `top="3rem"`).
+
 **height** - Set height of progress bar. Default height is `8px`. Pass the number not the unit. Unit is `px`
 
 **bgcolor** - Set background-color of progress bar. Default background-color is `#F43059`.
