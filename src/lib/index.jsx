@@ -4,12 +4,13 @@ const scrollStyle = (
   width,
   height = "8",
   bgcolor = "#F43059",
-  duration = "1"
+  duration = "1",
+  top = 0
 ) => ({
   margin: 0,
   padding: 0,
   position: "fixed",
-  top: 0,
+  top,
   zIndex: "9999",
   backgroundColor: `${bgcolor}`,
   height: `${height}px`,
@@ -60,8 +61,8 @@ class ProgressBar extends Component {
 
   render() {
     const { width } = this.state;
-    const { height, bgcolor, duration } = this.props;
-    return <div style={scrollStyle(width, height, bgcolor, duration)} />;
+    const { height, bgcolor, duration, top } = this.props;
+    return <div style={scrollStyle(width, height, bgcolor, duration, top)} />;
   }
 }
 
